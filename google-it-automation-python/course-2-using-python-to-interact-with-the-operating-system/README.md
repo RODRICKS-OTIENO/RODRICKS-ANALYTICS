@@ -5,7 +5,7 @@
 
 ## What was submitted
 
-No files have been uploaded for this course yet. The course notebook is a pending item: it does not exist yet.
+The Course 2 notebooks are now in the repo: `notebooks/text-files.ipynb`, `notebooks/letter-compiler.ipynb` and `notebooks/errors-and-exceptions.ipynb` (recovered from Coursera 9 Dec 2026).
 
 ## Key results
 
